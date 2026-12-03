@@ -38,7 +38,11 @@ of accepting that stage (D-200).
 The phase criteria further down remain the developers' own definition of done
 for each requirement. The stage checklists are the client's view of the same
 work, regrouped by stage, in plain words. The Thai version the client signs is
-the appendix to the MOU, kept outside this repository with it.
+appendix ก of the MOU, [`reference/mou-th.pdf`](reference/mou-th.pdf), and it
+is the one that counts (D-288). The tables below follow it item for item,
+except 1.5, 1.6 and 1.8, which test our decisions (D-229, D-232, D-234) where
+the MOU tests an emailed sign-in code and adding and deleting staff (Q-071);
+see *Where the MOU and these docs differ* in `02-scope-and-phases.md`.
 
 ## Payment-stage UAT checklists
 

@@ -23,7 +23,7 @@ Sorted by the phase they block. Phase numbers refer to `02-scope-and-phases.md`.
 | :--- | :--- | :--- |
 | **RESOLVED** | 44 | Answered from 2026-09-13 on. Decision recorded in `11-decisions.md`. |
 | **PARTIALLY RESOLVED** | 7 | Direction decided; one concrete detail still waits on data or an example. |
-| **UNRESOLVED** | 18 | Explicitly deferred by the client ("wait", "inspect first", "research") or still genuinely open. |
+| **UNRESOLVED** | 19 | Explicitly deferred by the client ("wait", "inspect first", "research") or still genuinely open. |
 
 ---
 
@@ -551,7 +551,7 @@ This is the substantive finding for the cap decision: **a cap of two would repro
   - Cut: the return, warranty and claim contact path (REQ-014, D-195), PDPA self-service (REQ-046, D-197), loyalty points and gift cards (D-199), and a direct BigSeller connection (D-201).
   - Kept, but changed: cancellation by staff only (REQ-013, D-196); the wishlist, scheduled in stage 3 (REQ-056, D-199); the stock cut from an Excel export rather than a separate admin page (REQ-020, D-201); phase 8 renamed "Security", with phases 8 and 9 delivered in stage 4 before ordering opens (D-198).
   - Commercial terms: a stage may slip up to four weeks at no extra cost; change requests are priced per man-day; bugs against a UAT checklist are fixed free for one month after stage 4; all external running costs are the client's (D-200).
-- **Effect:** Replaces the proposed phase dates (D-090) that answered Q-004. Phases in `02-scope-and-phases.md` still group the requirements; stages set the delivery order. Q-052's residual (a named approver) is closed by D-194. The MOU, with names, the payment split and tax details, is kept outside this repository.
+- **Effect:** Replaces the proposed phase dates (D-090) that answered Q-004. Phases in `02-scope-and-phases.md` still group the requirements; stages set the delivery order. Q-052's residual (a named approver) is closed by D-194. The MOU, with names, the payment split and tax details, was kept outside this repository until D-288 put it in `docs/reference/mou-th.pdf`.
 - **Ask:** client, via the project owner — signature pending
 
 ### Q-063: Which AWS services run the application, database, jobs and backups?
@@ -635,6 +635,15 @@ Not a question. The client source (`reference/client-summary-th.md`) does not me
 - **Answer:** None yet.
 - **Effect:** Until answered the back office is Thai only. If the client wants English back, the switch returns and `requirePermission` stops redirecting `/en/admin`; the English messages are still in place.
 - **Ask:** client, via the project owner
+
+## The MOU baseline (2026-12-03)
+
+### Q-071: Staff sign-in: does the MOU's email code, or D-232's no second factor, stand?
+- **Status:** UNRESOLVED — raised 2026-12-03 when the MOU was added as the baseline (D-288)
+- **Question:** The MOU (`reference/mou-th.pdf`, version 2) promises in stage 1 that staff sign in with a one-time code sent by email, and its UAT items 1.5 and 1.6 test exactly that (a wrong or missing code is refused). Its item 1.8 says the Top-level Admin adds and deletes staff. The project owner's decisions of 2026-11-14, recorded as made at the client's request, removed the second factor (D-232), had staff sign up like customers (D-229) and replaced deleting with a role change or a block (D-230, D-234); plan 016 is built that way and `15-acceptance-criteria.md` items 1.5, 1.6 and 1.8 test it. Which one stands: is the MOU corrected before it is signed, or is an emailed sign-in code and adding and deleting staff built for stage 1?
+- **Answer:** None yet.
+- **Effect:** Stage 1 is due 2026-12-15 and the client signs it off against the MOU's checklist, so as it stands items 1.5, 1.6 and 1.8 would fail. Until answered the code stays as D-232 and D-234 describe, and progress reports show these three items as not matching the MOU.
+- **Ask:** project owner, then the client if the MOU changes
 
 ---
 
