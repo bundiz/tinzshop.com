@@ -41,7 +41,7 @@ Prisma ([ADR-0001](adr/ADR-0001-backend-approach.md)). Hosting is AWS
 | [adr/](adr/) | Full architecture decision records. Summarised in `11-decisions.md` |
 | [plans/](plans/) | One numbered plan per phase, each carrying its own checklists. `001`, `002`, … |
 | [status/](status/) | One file per developer: what they are working on now |
-| [reference/](reference/) | The client's original Thai document. **Never edit it** |
+| [reference/](reference/) | The client's original Thai document, and the MOU (`mou-th.pdf`, the baseline for scope and progress, D-288). **Never edit either** |
 
 ## Conventions
 

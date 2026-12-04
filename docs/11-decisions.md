@@ -348,8 +348,8 @@ force: build to them, and change them only by recording a new answer in
 
 Recorded from the project owner's answers of 2026-11-14 (Q-062), given on the
 client's behalf while drafting the payment agreement (MOU). The MOU itself,
-which holds names, the payment split and tax details, is kept outside this
-repository. These rows carry the same force as the 2026-09-13 answers, pending
+which holds names, the payment split and tax details, was at first kept outside
+this repository; since D-288 it is in `docs/reference/mou-th.pdf`. These rows carry the same force as the 2026-09-13 answers, pending
 the client's signature on the MOU.
 
 | ID | Decision | Status | Detail |
@@ -363,6 +363,12 @@ the client's signature on the MOU.
 | D-199 | Loyalty points and gift cards are removed. The wishlist (REQ-056) is scheduled in stage 3. Supersedes D-089's backlog. | Accepted | [02](02-scope-and-phases.md#schedule-and-budget) |
 | D-200 | External running costs (AWS, the domain, K-Payment fees, email sending, security services) are the client's and outside the budget. A stage may slip up to four weeks at no extra cost; work outside the agreed scope is a change request priced per man-day; bugs against a UAT checklist are fixed free for one month after stage 4. | Accepted | [02](02-scope-and-phases.md#schedule-and-budget) |
 | D-201 | There is no direct BigSeller connection and no daily file sync. Stock is read from Shopee only, and staff cut stock in BigSeller from an Excel export of paid order lines in the admin order list, with no separate page. Supersedes D-081; refines D-096. | Accepted | [02](02-scope-and-phases.md#stock) |
+
+## The MOU as the baseline (project owner, 2026-12-03)
+
+| ID | Decision | Status | Detail |
+| :--- | :--- | :--- | :--- |
+| D-288 | The MOU (`docs/reference/mou-th.pdf`, version 2, not yet signed) is the project's baseline: the source of truth for what each payment stage delivers, its date, its UAT checklist and the commercial terms, and every progress report is measured against its stages and UAT items first (project owner, 2026-12-03: "this is baseline we do follow this MOU, after this time if i ask for progress refer from this pdf as main priority"). Where a doc or decision differs from it, the difference is listed in 02 and raised as an open question, not settled by either side winning silently. The PDF is never edited; a new version replaces it. Supersedes Q-062's note that the MOU is kept outside the repository. | Accepted | [02](02-scope-and-phases.md#schedule-and-budget) |
 
 ## How a decision gets recorded
 

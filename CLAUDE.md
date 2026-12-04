@@ -30,9 +30,9 @@ answered, and keep domain code off provider SDKs (D-050).
 
 **The client has confirmed the requirements (Q-001, 2026-09-13).** Every
 `REQ-0NN` in `docs/02-scope-and-phases.md` not individually marked REMOVED is
-CONFIRMED, not PROPOSED. 69 open questions are on record —
+CONFIRMED, not PROPOSED. 70 open questions are on record —
 see `docs/13-open-questions.md` for the full record: 44 RESOLVED, 7 PARTIALLY
-RESOLVED, 18 still genuinely UNRESOLVED (most waiting on a BigSeller
+RESOLVED, 19 still genuinely UNRESOLVED (most waiting on a BigSeller
 data-inspection session, the Shopee live go-live, Shopee's API call limit, or
 the choice of AWS services). Total budget is 100,000 THB, delivered in four
 payment stages due 2026-12-15, 2027-01-12, 2027-02-09 and 2027-03-02 —
@@ -41,6 +41,13 @@ against its UAT checklist in `docs/15-acceptance-criteria.md`. The MOU that
 commits to it is pending the client's signature. Only *our own* engineering decisions in
 `docs/11-decisions.md` are Accepted in the strict ADR sense; treat both that
 register and the RESOLVED rows in `docs/13-open-questions.md` as build-to.
+
+**The MOU is the baseline (D-288).** It is `docs/reference/mou-th.pdf` (Thai,
+version 2). It is the source of truth for what each stage delivers, its date
+and its UAT checklist (appendix ก). **When asked for progress, report it
+against the MOU first**: each stage and each of its UAT items, done or not,
+then the plans. Where the docs differ from it, see *Where the MOU and these
+docs differ* in `docs/02-scope-and-phases.md` and say so in the report.
 
 **Implementation is unblocked for plans 010, 011, 012, 013, 014, 015, 016 and 017 only** (the Shopee catalogue
 mirror — `docs/plans/010-shopee-catalogue-mirror.md`; the landing page and
@@ -78,7 +85,7 @@ hand from an admin list (D-096, which supersedes D-068; see also D-072).
 5. **Do not invent facts.** If the source does not say it, it is not true. Requirements, scope, dates, costs, business rules, API details and integration capabilities are all subject to this.
 6. **Do not resolve ambiguity yourself.** Record it in `docs/13-open-questions.md` in the existing format and leave it UNRESOLVED. A contradiction in the source is a question, not a puzzle to solve.
 7. **Treat inline Thai notes in the source as meeting notes, not requirements.** They belong under "Client discussion notes" and must never be promoted into scope or implementation instructions.
-8. **Never edit `docs/reference/client-summary-th.md`.** It is the client's document.
+8. **Never edit `docs/reference/client-summary-th.md` or `docs/reference/mou-th.pdf`.** The first is the client's document, the second the agreement (D-288).
 9. **An Accepted ADR is never edited.** Supersede it with a new one.
 10. **Respect file ownership.** Read `docs/09-coding-guidelines.md` Part 2 before editing. Shared files need agreement first.
 11. **Every decision gets a one-line row in `docs/11-decisions.md`** plus its reasoning in the document that owns the topic — both, in the same change, or neither.
@@ -102,6 +109,7 @@ hand from an admin list (D-096, which supersedes D-068; see also D-072).
 | Code style, branches, PRs, plans | `docs/09-coding-guidelines.md` |
 | Anything about running it in production | `docs/10-deployment.md` |
 | What has been decided, and why | `docs/11-decisions.md`, then `docs/adr/` |
+| Progress, and what was promised by when | `docs/reference/mou-th.pdf` first (D-288), then `docs/02-scope-and-phases.md#schedule-and-budget` and `docs/15-acceptance-criteria.md` |
 | An external system (payment, Shopee, BigSeller, mail relay) | `docs/14-integrations.md` |
 | What must pass before a phase is done, and who signs off | `docs/15-acceptance-criteria.md` |
 | What is being worked on now | `docs/plans/` and `docs/status/` |

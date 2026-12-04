@@ -47,6 +47,19 @@ stage may slip by up to four weeks at no extra cost, and work outside this
 scope is a change request priced per man-day (D-200). The plan is the project
 owner's of 2026-11-14 and is pending the client's signature on the MOU.
 
+> **The MOU is the baseline (D-288).** The agreement itself is in the
+> repository: [`reference/mou-th.pdf`](reference/mou-th.pdf) (Thai, version 2,
+> 9 pages, not yet signed or dated). It is the source of truth for what each
+> stage delivers, its due date, its UAT checklist and the commercial terms.
+> **A progress report is measured against the MOU first**: stage by stage,
+> and item by item against its appendix ก (the UAT checklist), then against
+> the plans in `plans/`. The table below is our English summary of it. Where
+> the two differ, the MOU is what was promised to the client, and the
+> difference is listed under
+> [*Where the MOU and these docs differ*](#where-the-mou-and-these-docs-differ)
+> with an open question until someone decides which one changes. Never edit
+> the PDF; a new version replaces it only when the project owner supplies one.
+
 | Stage | Due | Share | Delivers | Requirements |
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | 2026-12-15 | 20% (20,000 THB) | Architecture; staff accounts and roles (staff sign up like customers; D-229); the six roles; news, imported from the old site (plan 012, done), plus a staff news editor; AWS DEV and PROD with automatic deployment (ADR-0004); PROD showing news and the maintenance notice | REQ-032, 033, 034, 035, 047, 051, 057 |
@@ -64,6 +77,24 @@ holds news articles and staff accounts, but no customer or order data.
 (REQ-014, D-195), PDPA self-service (REQ-046, D-197), loyalty points and gift
 cards (D-199), and any direct BigSeller connection (D-201). There is no
 backlog left: the wishlist is REQ-056 in stage 3.
+
+### Where the MOU and these docs differ
+
+Checked on 2026-12-03 by reading `reference/mou-th.pdf` against this section
+and the stage checklists in `15-acceptance-criteria.md`. Stages 2, 3 and 4,
+the due dates, the amounts, the exclusions and the after-delivery terms match.
+These are the differences:
+
+| # | Where | The MOU says | These docs say | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | Stage 1, and UAT 1.5 and 1.6 | Staff sign in with a **one-time code sent by email** (OTP); a wrong or missing code is refused. | No second factor at sign-in, staff included; staff sign up like customers (D-229, D-232, REQ-032 changed). Our UAT 1.5 and 1.6 test sign-up and that a Customer or blocked account cannot open the back office. | Open — Q-071 |
+| 2 | UAT 1.8 | The Top-level Admin **adds and deletes** staff and sets their roles. | Staff sign up themselves; the Top-level Admin sets the role and blocks or unblocks; nothing is deleted (D-230, D-234). | Open — Q-071 |
+| 3 | UAT preamble | Every web page item is tested in Thai and English. | The back office is Thai only (D-259), pending the client's answer. | Open — Q-070 |
+| 4 | Stage 1 deliverables | Names Tailwind and Docker in the architecture. | The stage row says "Architecture"; both are already in the stack (`04-tech-stack-and-structure.md`). | Wording only |
+| 5 | Change requests | Priced at **500 THB per man-day**, and started only after the client signs the approval; an approved change may move the affected stage's date. | Priced per man-day, no rate given (D-200). | The MOU adds detail; no conflict |
+| 6 | UAT sign-off | The approver's name is a blank to fill in. | The client's owner (D-194). | Filled in at signature |
+| 7 | Payment | Each stage is paid after sign-off, split 50/50 between the two developers, with 3% withholding tax and a 50 ทวิ certificate. | Not recorded here: it is the developers' arrangement, not a system requirement. | No conflict |
+| 8 | Open pull request #39 | Has no REQ-058 (site sale limit), REQ-059 (stock check before payment), REQ-060 (site-only products), UAT 2.15–2.18 and 3.23, or "code-complete one week early" (D-206). | Pull request #39, not merged, adds them. | If #39 merges, they are commitments beyond the MOU unless the MOU gains them |
 
 ---
 
