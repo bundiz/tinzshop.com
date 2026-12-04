@@ -94,7 +94,7 @@ These are the differences:
 | 5 | Change requests | Priced at **500 THB per man-day**, and started only after the client signs the approval; an approved change may move the affected stage's date. | Priced per man-day, no rate given (D-200). | The MOU adds detail; no conflict |
 | 6 | UAT sign-off | The approver's name is a blank to fill in. | The client's owner (D-194). | Filled in at signature |
 | 7 | Payment | Each stage is paid after sign-off, split 50/50 between the two developers, with 3% withholding tax and a 50 ทวิ certificate. | Not recorded here: it is the developers' arrangement, not a system requirement. | No conflict |
-| 8 | Open pull request #39 | Has no REQ-058 (site sale limit), REQ-059 (stock check before payment), REQ-060 (site-only products), UAT 2.15–2.18 and 3.23, or "code-complete one week early" (D-206). | Pull request #39, not merged, adds them. | If #39 merges, they are commitments beyond the MOU unless the MOU gains them |
+| 8 | Closed pull request #39 | Has no REQ-058 (site sale limit), REQ-059 (stock check before payment), REQ-060 (site-only products), UAT 2.15–2.18 and 3.23, or "code-complete one week early" (D-206). | None of these are in the docs: #39, which proposed them, was closed unmerged on 2026-12-04 (D-289). | No conflict. To add them, the MOU or a change request comes first |
 
 ---
 

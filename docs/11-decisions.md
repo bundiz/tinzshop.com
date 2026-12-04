@@ -369,6 +369,7 @@ the client's signature on the MOU.
 | ID | Decision | Status | Detail |
 | :--- | :--- | :--- | :--- |
 | D-288 | The MOU (`docs/reference/mou-th.pdf`, version 2, not yet signed) is the project's baseline: the source of truth for what each payment stage delivers, its date, its UAT checklist and the commercial terms, and every progress report is measured against its stages and UAT items first (project owner, 2026-12-03: "this is baseline we do follow this MOU, after this time if i ask for progress refer from this pdf as main priority"). Where a doc or decision differs from it, the difference is listed in 02 and raised as an open question, not settled by either side winning silently. The PDF is never edited; a new version replaces it. Supersedes Q-062's note that the MOU is kept outside the repository. | Accepted | [02](02-scope-and-phases.md#schedule-and-budget) |
+| D-289 | Pull request #39 (REQ-058 site sale limit, REQ-059 stock check before payment, REQ-060 site-only products, D-202 to D-209, UAT 2.15–2.18 and 3.23) is closed without merging (project owner, 2026-12-04): it was built on a history `main` no longer shares, and its features are not in the MOU (D-288). They are not in scope; the IDs it used (REQ-058 to REQ-060, D-202 to D-209, Q-065 to Q-067 in that branch) stay unused in `main`, and adding the features again takes the MOU or a change request first. Its branch is kept for reference. | Accepted | [02](02-scope-and-phases.md#where-the-mou-and-these-docs-differ) |
 
 ## How a decision gets recorded
 
